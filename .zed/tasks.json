@@ -1,0 +1,17 @@
+[
+  {
+    "label": "xelatex twice",
+    "command": "cmd",
+    "args": [
+      "/C",
+      "xelatex -interaction=nonstopmode -synctex=1 \"$ZED_FILENAME\" && xelatex -interaction=nonstopmode -synctex=1 \"$ZED_FILENAME\"",
+    ],
+    "cwd": "$ZED_DIRNAME",
+    "tags": ["latex-build"],
+    "save": "all",
+    "reveal": "always",
+    "hide": "on_success",
+    "use_new_terminal": false,
+    "allow_concurrent_runs": false,
+  },
+]
